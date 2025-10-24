@@ -1,0 +1,19 @@
+{
+	"sans": [
+		"derp.kuduoduo.net"
+	],
+	"issuer_data": {
+		"url": "https://acme-v02.api.letsencrypt.org/acme/cert/05877dd853a8f0b902f5984c6e74a35296de",
+		"ca": "https://acme-v02.api.letsencrypt.org/directory",
+		"account": "https://acme-v02.api.letsencrypt.org/acme/acct/2725433941",
+		"renewal_info": {
+			"suggestedWindow": {
+				"start": "2025-12-21T16:39:44Z",
+				"end": "2025-12-23T11:50:34Z"
+			},
+			"_uniqueIdentifier": "rkie3IcdRKBv2qLlYHQEeMKcAIA.BYd92FOo8LkC9ZhMbnSjUpbe",
+			"_retryAfter": "2025-10-24T04:54:14.156209798+08:00",
+			"_selectedTime": "2025-12-23T06:11:26Z"
+		}
+	}
+}

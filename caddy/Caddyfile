@@ -1,0 +1,4 @@
+https://www.kuduoduo.net {
+	reverse_proxy /web* http://localhost:8090
+	reverse_proxy * http://localhost:8080
+}

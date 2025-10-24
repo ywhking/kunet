@@ -1,0 +1,13 @@
+regions:
+  900:
+    regionid: 900
+    regioncode: ali 
+    regionname: Aliyun beijing 
+    nodes:
+      - name: 900a
+        regionid: 900
+        hostname: derp.kuduoduo.net
+        ipv4: 8.130.189.24
+        stunport: 3478
+        stunonly: false
+        derpport: 12345
